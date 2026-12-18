@@ -1,0 +1,80 @@
+/* Page background: purple gradient that fills the whole screen */
+body {
+  min-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* White card in the middle */
+.form-card {
+  background: #ffffff;
+  width: 100%;
+  max-width: 460px;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+}
+
+/* Heading and subtitle */
+.form-card h1 {
+  font-size: 1.9rem;
+  font-weight: 700;
+  color: #333333;
+  text-align: center;
+  margin-bottom: 6px;
+}
+.form-card .subtitle {
+  text-align: center;
+  color: #777777;
+  margin-bottom: 28px;
+}
+
+/* Labels and input boxes */
+.form-label {
+  font-weight: 700;
+  color: #333333;
+  font-size: 0.95rem;
+}
+.form-control {
+  padding: 12px 15px;
+  border: 1px solid #dddddd;
+  border-radius: 8px;
+}
+.form-control:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.25);
+}
+
+/* Main purple button */
+.btn-purple {
+  background-color: #667eea;
+  color: #ffffff;
+  font-weight: 700;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+}
+.btn-purple:hover {
+  background-color: #5568d3;
+  color: #ffffff;
+}
+
+/* Text link under the button */
+.bottom-text {
+  text-align: center;
+  color: #555555;
+  margin-top: 20px;
+  margin-bottom: 0;
+}
+.bottom-text a {
+  color: #667eea;
+  font-weight: 700;
+  text-decoration: none;
+}
+.bottom-text a:hover {
+  text-decoration: underline;
+}
