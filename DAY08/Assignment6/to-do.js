@@ -55,9 +55,3 @@ form.addEventListener("submit", (event) => {
   input.value = "";
   input.focus();
 });
-
-// Sample tasks shown in the assignment picture
-addTask("Learn HTML", true);
-addTask("Practice CSS", true);
-addTask("Build JavaScript Projects");
-addTask("Revise DOM Manipulation");
