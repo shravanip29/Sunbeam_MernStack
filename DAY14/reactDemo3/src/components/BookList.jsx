@@ -1,3 +1,5 @@
+//To display list of books
+
 import BookCard from "./BookCard";
 
 export default function BookList() {
